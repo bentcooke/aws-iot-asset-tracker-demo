@@ -99,7 +99,7 @@ Resources:
       RuleName: 'at_location_decode'
       TopicRulePayload:
         RuleDisabled: 'false'
-        Sql: SELECT * as at_uplink FROM '$aws/iotwireless/events/device_location/+/sidewalk/wireless_devices'
+        Sql: SELECT * as at_uplink
         Actions:
         - Lambda:
             FunctionArn: !GetAtt UplinkDecodeLambdaFunction.Arn
